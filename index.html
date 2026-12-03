@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Identificador de plantas medicinales</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <style>
+    body{font-family:sans-serif;max-width:480px;margin:auto;padding:16px;text-align:center;background:#fafdf9}
+    button,label.btn{background:#2e7d32;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px;margin:4px;display:inline-block;cursor:pointer}
+    img{max-width:100%;border-radius:12px;margin:12px 0}
+    #card{text-align:left;background:#eef7ee;padding:12px;border-radius:12px;display:none}
+    #estado,#vistaTxt{color:#666;font-size:14px}
+    #vista{display:none;width:112px;height:112px;border-radius:8px;border:1px solid #cde}
+    #top3{font-size:13px;color:#444;margin-top:8px}
+    input[type=file]{display:none}
+  </style>
+</head>
+<body>
+  <h2>🌿 Identificador de plantas medicinales</h2>
+  <p>Toma o sube una foto de la hoja sobre fondo blanco</p>
+  <label class="btn">📷 Tomar foto<input type="file" id="cam" accept="image/*" capture="environment"></label>
+  <label class="btn">🖼️ Subir imagen<input type="file" id="gal" accept="image/*"></label>
+  <p id="estado">Cargando modelo...</p>
+  <img id="foto" style="display:none">
+  <div><canvas id="vista" width="224" height="224"></canvas><div id="vistaTxt" style="display:none">Lo que ve el modelo</div></div>
+  <div id="card"></div>
+
+<script>
+let modelo, clases, info;
+async function iniciar(){
+  modelo = await tf.loadLayersModel('tfjs_model/model.json');
+  clases = await (await fetch('clases.json')).json();
+  info   = await (await fetch('plantas_info.json')).json();
+  document.getElementById('estado').textContent = 'Modelo listo ✅';
+}
+iniciar();
+
+// ==CAJA==
+// Detecta la hoja sobre el fondo y devuelve un cuadrado (sin deformar) que la contiene
+function calcularCaja(d, w, h){
+  const m = Math.max(2, Math.round(Math.min(w,h)*0.03));
+  const R=[],G=[],B=[];
+  for(let y=0;y<h;y++){
+    for(let x=0;x<w;x++){
+      if(x<m||x>=w-m||y<m||y>=h-m){ const i=(y*w+x)*4; R.push(d[i]);G.push(d[i+1]);B.push(d[i+2]); }
+    }
+  }
+  const med=a=>{a.sort((p,q)=>p-q);return a[a.length>>1];};
+  const br=med(R),bg=med(G),bb=med(B);
+  const col=new Array(w).fill(0), fila=new Array(h).fill(0);
+  let total=0;
+  for(let y=0;y<h;y++){
+    for(let x=0;x<w;x++){
+      const i=(y*w+x)*4;
+      const dist=Math.abs(d[i]-br)+Math.abs(d[i+1]-bg)+Math.abs(d[i+2]-bb);
+      if(dist>150){col[x]++;fila[y]++;total++;}
+    }
+  }
+  const lado0=Math.min(w,h);
+  if(total < w*h*0.002){
+    return {x:(w-lado0)/2,y:(h-lado0)/2,s:lado0,ok:false};
+  }
+  const minC=Math.max(2,Math.round(h*0.005)), minF=Math.max(2,Math.round(w*0.005));
+  let x0=0;while(x0<w-1&&col[x0]<minC)x0++;
+  let x1=w-1;while(x1>0&&col[x1]<minC)x1--;
+  let y0=0;while(y0<h-1&&fila[y0]<minF)y0++;
+  let y1=h-1;while(y1>0&&fila[y1]<minF)y1--;
+  const bw=x1-x0+1, bh=y1-y0+1;
+  let s=Math.max(bw,bh)*1.3;
+  s=Math.max(s,lado0*0.3); s=Math.min(s,lado0);
+  const cx=(x0+x1)/2, cy=(y0+y1)/2;
+  const x=Math.min(Math.max(cx-s/2,0),w-s), y=Math.min(Math.max(cy-s/2,0),h-s);
+  return {x,y,s,ok:true};
+}
+// ==/CAJA==
+
+function cargar(e){
+  const f = e.target.files[0]; if(!f) return;
+  const img = document.getElementById('foto');
+  img.onload = predecir;
+  img.src = URL.createObjectURL(f);
+  img.style.display = 'block';
+}
+document.getElementById('cam').addEventListener('change', cargar);
+document.getElementById('gal').addEventListener('change', cargar);
+
+function nombreClase(c){ return c==='otra_planta' ? 'Otra planta' : (info[c] ? info[c].nombre : c); }
+
+async function predecir(){
+  if(!modelo){ document.getElementById('estado').textContent='El modelo aún está cargando...'; return; }
+  const img = document.getElementById('foto');
+  const W = img.naturalWidth, H = img.naturalHeight;
+
+  // 1) detectar la hoja en una copia reducida
+  const esc = Math.min(1, 320/Math.max(W,H));
+  const w = Math.max(1, Math.round(W*esc)), h = Math.max(1, Math.round(H*esc));
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const cx = c.getContext('2d', {willReadFrequently:true});
+  cx.drawImage(img, 0, 0, w, h);
+  const caja = calcularCaja(cx.getImageData(0,0,w,h).data, w, h);
+
+  // 2) recortar un cuadrado de la foto original y llevarlo a 224x224 sin deformar
+  const kx = W/w, ky = H/h;
+  const vista = document.getElementById('vista');
+  vista.getContext('2d').drawImage(img, caja.x*kx, caja.y*ky, caja.s*kx, caja.s*ky, 0, 0, 224, 224);
+  vista.style.display = 'inline-block';
+  document.getElementById('vistaTxt').style.display = 'block';
+
+  // 3) predecir
+  const t = tf.tidy(()=> tf.browser.fromPixels(vista).toFloat().div(127.5).sub(1).expandDims(0));
+  const p = Array.from(await modelo.predict(t).data());
+  t.dispose();
+
+  const orden = p.map((v,i)=>i).sort((a,b)=>p[b]-p[a]);
+  const i = orden[0];
+  const conf = (p[i]*100).toFixed(1);
+  const top3 = '<div id="top3"><b>Otras opciones:</b> ' + orden.slice(0,3)
+      .map(k=> nombreClase(clases[k]) + ' ' + (p[k]*100).toFixed(0) + '%').join(' · ') + '</div>';
+  const card = document.getElementById('card');
+  card.style.display = 'block';
+
+  if (clases[i]==='otra_planta' || p[i] < 0.7){
+    card.innerHTML = `<b>No reconocida como planta medicinal del catálogo</b><br>Confianza: ${conf}%${top3}`;
+    return;
+  }
+  const d = info[clases[i]];
+  card.innerHTML = `<h3>${d.nombre}</h3>
+    <i>${d.cientifico}</i><br><br>
+    <b>Características:</b> ${d.caracteristicas}<br><br>
+    <b>Usos tradicionales:</b> ${d.usos}<br><br>
+    <small>Confianza: ${conf}%. Información solo educativa, no sustituye consejo médico.</small>${top3}`;
+}
+</script>
+</body>
+</html>

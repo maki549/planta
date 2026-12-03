@@ -1,0 +1,38 @@
+{
+  "aloe_vera": {
+    "nombre": "Aloe vera (sábila)",
+    "cientifico": "Aloe barbadensis miller",
+    "caracteristicas": "Hojas gruesas, carnosas y alargadas, con pequeñas espinas en los bordes y gel transparente en el interior.",
+    "usos": "Uso tópico para quemaduras leves e irritación de la piel; hidratante."
+  },
+  "menta": {
+    "nombre": "Menta",
+    "cientifico": "Mentha spp.",
+    "caracteristicas": "Hojas ovaladas con borde dentado, de color verde intenso y aroma fresco muy marcado.",
+    "usos": "En infusión para molestias digestivas leves; aromatizante."
+  },
+  "albahaca_tulsi": {
+    "nombre": "Albahaca sagrada (Tulsi)",
+    "cientifico": "Ocimum tenuiflorum",
+    "caracteristicas": "Hojas pequeñas, ovaladas y aromáticas, de tallo ramificado.",
+    "usos": "Infusión tradicional para resfriados y tos leves."
+  },
+  "neem": {
+    "nombre": "Neem",
+    "cientifico": "Azadirachta indica",
+    "caracteristicas": "Hojas compuestas, formadas por foliolos alargados de borde aserrado.",
+    "usos": "Uso tradicional como antiséptico tópico y repelente natural."
+  },
+  "guayaba": {
+    "nombre": "Guayaba",
+    "cientifico": "Psidium guajava",
+    "caracteristicas": "Hojas ovaladas con nervaduras muy marcadas, textura algo áspera.",
+    "usos": "Infusión de hojas usada tradicionalmente para molestias estomacales."
+  },
+  "limon": {
+    "nombre": "Limón",
+    "cientifico": "Citrus limon",
+    "caracteristicas": "Hojas ovaladas, brillantes y de borde liso o ligeramente ondulado, con aroma cítrico al estrujarlas.",
+    "usos": "Infusión de hojas para resfriados leves; fuente de vitamina C (fruto)."
+  }
+}
