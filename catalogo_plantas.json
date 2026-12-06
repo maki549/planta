@@ -1,0 +1,344 @@
+[
+ {
+  "nombre": "Sábila (aloe vera)",
+  "otros": "aloe",
+  "cientifico": "Aloe barbadensis",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "medio",
+  "para": "Uso tópico en la piel.",
+  "descripcion": "Hojas gruesas y carnosas con espinas en los bordes.",
+  "cuanto": "Uso sobre la piel. No tomar el látex.",
+  "riesgos": "El látex (capa amarilla) tomado puede causar cólicos y diarrea; en dosis altas puede dañar el riñón.",
+  "fuente": {
+   "t": "NCCIH: Aloe vera",
+   "u": "https://www.nccih.nih.gov/health/aloe-vera"
+  },
+  "clase": "aloe_vera"
+ },
+ {
+  "nombre": "Menta",
+  "otros": "hierbabuena",
+  "cientifico": "Mentha spp.",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Molestias digestivas leves.",
+  "descripcion": "Hojas dentadas y muy aromáticas.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "No ingerir su aceite esencial sin indicación profesional. Precaución en embarazo y niños pequeños.",
+  "fuente": null,
+  "clase": "menta"
+ },
+ {
+  "nombre": "Albahaca sagrada (tulsi)",
+  "otros": "tulsi albahaca santa",
+  "cientifico": "Ocimum tenuiflorum",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Resfriado y tos leves.",
+  "descripcion": "Hojas pequeñas, ovaladas y aromáticas.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "Precaución en embarazo, lactancia y si tomas medicamentos.",
+  "fuente": null,
+  "clase": "albahaca_tulsi"
+ },
+ {
+  "nombre": "Neem",
+  "otros": "",
+  "cientifico": "Azadirachta indica",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "medio",
+  "para": "Uso tradicional sobre la piel y como repelente.",
+  "descripcion": "Hojas compuestas con folíolos aserrados.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "No dar aceite ni preparados de neem a niños. Evitar en embarazo.",
+  "fuente": null,
+  "clase": "neem"
+ },
+ {
+  "nombre": "Guayaba",
+  "otros": "",
+  "cientifico": "Psidium guajava",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Molestias estomacales y diarrea leve.",
+  "descripcion": "Hojas ovaladas con nervaduras marcadas.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "Si la diarrea dura, hay sangre, fiebre o deshidratación, acude al médico.",
+  "fuente": null,
+  "clase": "guayaba"
+ },
+ {
+  "nombre": "Limón",
+  "otros": "",
+  "cientifico": "Citrus limon",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Infusión de hojas en resfriados leves.",
+  "descripcion": "Hojas brillantes con aroma cítrico.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "El jugo sobre la piel expuesta al sol puede causar manchas o quemaduras.",
+  "fuente": null,
+  "clase": "limon"
+ },
+ {
+  "nombre": "Hierba santa",
+  "otros": "hoja santa acuyo momo",
+  "cientifico": "Piper auritum",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "medio",
+  "para": "Desinflamar y molestias digestivas.",
+  "descripcion": "Hoja grande en forma de corazón, con aroma parecido al anís.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "Contiene safrol, un compuesto que requiere precaución. Evitar consumo frecuente o concentrado, y en embarazo.",
+  "fuente": {
+   "t": "Universidad Veracruzana: hierba santa",
+   "u": "https://www.uv.mx/orizaba/cba/files/2023/03/9.-HIERBA-SANTA.pdf"
+  },
+  "clase": ""
+ },
+ {
+  "nombre": "Malvavisco",
+  "otros": "malva",
+  "cientifico": "Althaea officinalis",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Irritación de boca o garganta con tos seca; molestias digestivas leves.",
+  "descripcion": "Planta de hojas suaves; la monografía citada se refiere a la raíz. En México otras plantas reciben este nombre.",
+  "cuanto": "Solo raíz, adultos, tos o garganta: 0.5 a 3 g macerados en 150 ml de agua, varias veces al día, máximo 15 g al día. Consultar si dura más de 1 semana. No usar en menores de 3 años.",
+  "riesgos": "No usar en alergia a la planta. No recomendado en embarazo o lactancia. Separar al menos 30 a 60 minutos de otros medicamentos.",
+  "fuente": {
+   "t": "Agencia Europea de Medicamentos: Althaea officinalis, raíz",
+   "u": "https://ema.europa.eu/documents/herbal-monograph/final-european-union-herbal-monograph-althaea-officinalis-l-radix_en.pdf"
+  },
+  "clase": ""
+ },
+ {
+  "nombre": "Lengua de vaca",
+  "otros": "",
+  "cientifico": "Rumex spp.",
+  "medicinal": "Uso tradicional y comestible",
+  "nivel": "medio",
+  "para": "Pendiente de verificar.",
+  "descripcion": "Hojas largas, a veces de borde ondulado. Se consume como quelite.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "Varias especies de Rumex contienen oxalatos: precaución con problemas de riñón. Confirmar la especie.",
+  "fuente": null,
+  "clase": ""
+ },
+ {
+  "nombre": "Pimpinela",
+  "otros": "",
+  "cientifico": "Especie por confirmar",
+  "medicinal": "Pendiente de verificar",
+  "nivel": "pendiente",
+  "para": "Pendiente de verificar.",
+  "descripcion": "El nombre común se usa para plantas distintas.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "No consumir sin identificar la especie.",
+  "fuente": null,
+  "clase": ""
+ },
+ {
+  "nombre": "Cempasúchil",
+  "otros": "flor de muerto sempasuchil",
+  "cientifico": "Tagetes erecta",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Dolor de estómago, indigestión y cólicos.",
+  "descripcion": "Flor amarilla o naranja de aroma intenso.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "En exceso puede causar náusea, vómito o diarrea. Puede causar alergia en la piel: no aplicar sobre ronchas sin consultar. Evitar en embarazo.",
+  "fuente": {
+   "t": "Infobae: efectos secundarios del té de cempasúchil",
+   "u": "https://www.infobae.com/mexico/2025/07/25/cuales-son-los-efectos-secundarios-del-te-de-cempasuchil/"
+  },
+  "clase": ""
+ },
+ {
+  "nombre": "Jazmín",
+  "otros": "",
+  "cientifico": "Jasminum spp.",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Uso aromático y relajante (pendiente de verificar).",
+  "descripcion": "Arbusto o enredadera de flores blancas muy aromáticas.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "Hay plantas llamadas jazmín que son tóxicas. Confirmar la especie.",
+  "fuente": null,
+  "clase": "jazmin"
+ },
+ {
+  "nombre": "Floripondio",
+  "otros": "florifundio",
+  "cientifico": "Brugmansia spp.",
+  "medicinal": "No usar: planta tóxica",
+  "nivel": "alto",
+  "para": "No se recomienda ningún uso casero.",
+  "descripcion": "Arbusto con flores grandes en forma de trompeta que cuelgan.",
+  "cuanto": "NINGUNA. No consumir ni fumar.",
+  "riesgos": "Contiene atropina y escopolamina: confusión, alucinaciones y pupilas dilatadas; la intoxicación puede ser grave. En emergencia llama al 911.",
+  "fuente": {
+   "t": "Forensic Toxicology: intoxicación por Brugmansia y Datura",
+   "u": "https://link.springer.com/article/10.1007/s11419-019-00500-2"
+  },
+  "clase": ""
+ },
+ {
+  "nombre": "Toloache",
+  "otros": "",
+  "cientifico": "Datura spp.",
+  "medicinal": "No usar: planta tóxica",
+  "nivel": "alto",
+  "para": "No se recomienda ningún uso casero.",
+  "descripcion": "Flores en trompeta hacia arriba y fruto con espinas.",
+  "cuanto": "NINGUNA. No consumir ni fumar.",
+  "riesgos": "Alucinaciones, pérdida de memoria; puede ser mortal. En emergencia llama al 911.",
+  "fuente": {
+   "t": "UTEP Herbal Safety: toloache",
+   "u": "https://utep.edu/herbal-safety/hechos-herbarios/hojas-de-datos-a-base-de-hierbas/toloache.html"
+  },
+  "clase": ""
+ },
+ {
+  "nombre": "Ruda",
+  "otros": "",
+  "cientifico": "Ruta graveolens",
+  "medicinal": "Uso tradicional, pero tóxica",
+  "nivel": "alto",
+  "para": "Tradicionalmente dolor de estómago y de cabeza.",
+  "descripcion": "Arbusto pequeño de hojas verde azulado y olor fuerte.",
+  "cuanto": "No se recomienda tomarla.",
+  "riesgos": "Puede dañar hígado y riñón. Prohibida en embarazo (riesgo de aborto) y en niños. Puede causar reacciones en la piel con el sol.",
+  "fuente": {
+   "t": "INCHEM: Ruta graveolens",
+   "u": "https://www.inchem.org/documents/pims/plant/rutagrav.htm"
+  },
+  "clase": ""
+ },
+ {
+  "nombre": "Poleo",
+  "otros": "",
+  "cientifico": "Mentha pulegium (confirmar especie)",
+  "medicinal": "Uso tradicional, pero con riesgo",
+  "nivel": "alto",
+  "para": "Tradicionalmente molestias digestivas y respiratorias.",
+  "descripcion": "Hojas pequeñas; existen plantas distintas llamadas poleo, de hoja alargada o redonda.",
+  "cuanto": "No hay dosis confiable establecida. Nunca tomar el aceite.",
+  "riesgos": "La pulegona puede dañar el hígado. El aceite es tóxico. Evitar en embarazo y niños. Un tipo menos concentrado no significa seguro.",
+  "fuente": {
+   "t": "MedlinePlus: poleo",
+   "u": "https://medlineplus.gov/spanish/druginfo/natural/480.html"
+  },
+  "clase": ""
+ },
+ {
+  "nombre": "Laurel",
+  "otros": "",
+  "cientifico": "Laurus nobilis",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Molestias digestivas y gases.",
+  "descripcion": "Hoja dura, alargada y aromática.",
+  "cuanto": "Indicación de clase (verificar con el profesor): 1 hoja en 500 ml de agua.",
+  "riesgos": "Infusiones concentradas pueden causar náusea, vómito e irritación del estómago. El aceite requiere más cuidado. Evitar infusión en embarazo y lactancia. Hay plantas parecidas tóxicas.",
+  "fuente": {
+   "t": "Eroski Consumer: el laurel",
+   "u": "https://www.consumer.es/?p=14876"
+  },
+  "clase": ""
+ },
+ {
+  "nombre": "Orégano",
+  "otros": "",
+  "cientifico": "Origanum vulgare / Lippia graveolens",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Molestias digestivas y tos (pendiente de verificar).",
+  "descripcion": "Hojas pequeñas y muy aromáticas, usadas en cocina.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "No ingerir el aceite esencial. Precaución en embarazo con dosis mayores a las de cocina.",
+  "fuente": null,
+  "clase": ""
+ },
+ {
+  "nombre": "Cedrón",
+  "otros": "sedron hierba luisa",
+  "cientifico": "Aloysia citrodora",
+  "medicinal": "Sí, de uso tradicional",
+  "nivel": "precaucion",
+  "para": "Digestivo y relajante.",
+  "descripcion": "Hojas alargadas con aroma a limón.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "Puede sumar sueño con sedantes. En exceso, molestias estomacales.",
+  "fuente": {
+   "t": "Tua Saúde: infusión de cedrón",
+   "u": "https://www.tuasaude.com/es/news/?p=4800"
+  },
+  "clase": ""
+ },
+ {
+  "nombre": "Botón shihuite",
+  "otros": "botonshihuite",
+  "cientifico": "Por identificar",
+  "medicinal": "Pendiente de verificar",
+  "nivel": "pendiente",
+  "para": "Anotado en clase: fiebre y viruela (sin verificar).",
+  "descripcion": "Falta confirmar nombre científico.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "No usar en lugar de atención médica. Fiebre alta o erupciones requieren médico.",
+  "fuente": null,
+  "clase": ""
+ },
+ {
+  "nombre": "Espule",
+  "otros": "",
+  "cientifico": "Por identificar",
+  "medicinal": "Pendiente de verificar",
+  "nivel": "pendiente",
+  "para": "Pendiente.",
+  "descripcion": "Falta confirmar el nombre.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "No consumir sin identificar.",
+  "fuente": null,
+  "clase": ""
+ },
+ {
+  "nombre": "Óleo",
+  "otros": "",
+  "cientifico": "Por identificar",
+  "medicinal": "Pendiente de verificar",
+  "nivel": "pendiente",
+  "para": "Pendiente.",
+  "descripcion": "Falta confirmar si es una planta o un aceite.",
+  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
+  "riesgos": "No consumir sin identificar.",
+  "fuente": null,
+  "clase": ""
+ },
+ {
+  "nombre": "Aceites esenciales",
+  "otros": "aceite",
+  "cientifico": "No es una planta",
+  "medicinal": "Producto concentrado",
+  "nivel": "alto",
+  "para": "Aromaterapia.",
+  "descripcion": "Extractos muy concentrados de plantas.",
+  "cuanto": "No ingerir sin indicación profesional.",
+  "riesgos": "No ingerir ni aplicar puros. Guardar lejos de niños. Consultar en embarazo.",
+  "fuente": null,
+  "clase": ""
+ },
+ {
+  "nombre": "Baño de bosque",
+  "otros": "shinrin yoku",
+  "cientifico": "No es una planta",
+  "medicinal": "Práctica de bienestar",
+  "nivel": "precaucion",
+  "para": "Relajación al pasar tiempo en el bosque.",
+  "descripcion": "Caminar con calma y atención en un entorno natural.",
+  "cuanto": "No aplica.",
+  "riesgos": "No tocar ni probar plantas desconocidas. No sustituye tratamiento médico.",
+  "fuente": null,
+  "clase": ""
+ }
+]
