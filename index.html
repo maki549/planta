@@ -5,65 +5,110 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Identificador de plantas medicinales</title>
   <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body{font-family:sans-serif;max-width:480px;margin:auto;padding:16px;text-align:center;background:#fafdf9}
-    button,label.btn{background:#2e7d32;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px;margin:4px;display:inline-block;cursor:pointer}
-    img{max-width:100%;border-radius:12px;margin:12px 0}
-    #card{text-align:left;background:#eef7ee;padding:12px;border-radius:12px;display:none}
-    #estado,#vistaTxt{color:#666;font-size:14px}
-    #vista{display:none;width:112px;height:112px;border-radius:8px;border:1px solid #cde}
+    :root{--verde:#155229;--hoja:#1f7a34;--crema:#edf6e6;--amarillo:#ffd400}
+    *{box-sizing:border-box} [hidden]{display:none!important}
+    body{font-family:'Nunito',sans-serif;margin:0;background:var(--crema);text-align:center;color:#1d2b20}
+    h1,h2,h3{font-family:'Lilita One','Nunito',sans-serif;font-weight:400;letter-spacing:.3px}
+    header{position:sticky;top:0;z-index:5;background:var(--verde);border-bottom:5px solid var(--amarillo);display:flex;align-items:center;gap:12px;padding:12px 16px}
+    header h1{color:#fff;font-size:22px;margin:0;text-align:left;flex:1}
+    #atras{background:var(--amarillo);color:var(--verde);border:0;border-radius:50%;width:42px;height:42px;font-size:24px;font-weight:800;cursor:pointer;flex:none}
+    main{max-width:520px;margin:auto;padding:16px}
+    h2{color:var(--hoja);font-size:32px;margin:12px 0}
+    button.btn,label.btn{font-family:inherit;font-weight:800;background:var(--hoja);color:#fff;border:0;border-radius:30px;padding:13px 20px;font-size:16px;margin:4px;display:inline-block;cursor:pointer}
+    #irBuscar{background:var(--amarillo);color:var(--verde);width:100%;margin:14px 0 0}
+    img{max-width:100%;border-radius:16px;margin:12px 0}
+    #card{text-align:left;background:#fff;padding:14px;border-radius:16px;display:none}
+    #estado,#vistaTxt{color:#556;font-size:14px}
+    #vista{display:none;width:112px;height:112px;border-radius:10px;border:2px solid #fff}
     #top3{font-size:13px;color:#444;margin-top:8px}
     input[type=file]{display:none}
-      nav button{padding:9px 12px;font-size:14px} nav button.on{background:#14481a}
-    .aviso{background:#fff4d6;border:1px solid #e3b341;border-radius:12px;padding:12px;text-align:left;font-size:14px;margin:10px 0}
-    #q{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #9c9;border-radius:10px}
-    .ficha{text-align:left;background:#eef7ee;border-radius:12px;padding:12px;margin:10px 0;border-left:8px solid #2e7d32}
-    .ficha.medio{border-color:#e08a00} .ficha.alto{border-color:#c62828;background:#fdecea} .ficha.pendiente{border-color:#888;background:#f1f1f1}
-    summary{cursor:pointer;font-weight:bold}
+    .aviso{background:#fff4c2;border:2px solid var(--amarillo);border-radius:16px;padding:14px;text-align:left;font-size:14px;margin:0 0 8px}
+    #q{width:100%;padding:14px 18px;font:600 16px 'Nunito',sans-serif;border:2px solid #b9d8bd;border-radius:30px;background:#fff;margin-bottom:14px}
+    #res{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    #res>.aviso{grid-column:1/-1}
+    .mini{--c:#1f7a34;font-family:inherit;background:#fff;border:0;border-top:7px solid var(--c);border-radius:18px;padding:14px 10px;cursor:pointer;box-shadow:0 4px 12px #15522922;display:flex;flex-direction:column;align-items:center;gap:6px;color:inherit}
+    .mini .ico{font-size:34px} .mini b{font:400 19px 'Lilita One','Nunito',sans-serif;color:var(--verde)} .mini i{font-size:12px;color:#667}
+    .chip{background:var(--c);color:#fff;border-radius:20px;padding:3px 10px;font-size:11px;font-weight:800}
+    .medio{--c:#c96f00} .alto{--c:#c62828} .pendiente{--c:#6f756f} .precaucion{--c:#1f7a34}
+    .ficha{--c:#1f7a34;text-align:left;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 4px 14px #15522926;margin:12px 0}
+    .ficha.medio{--c:#c96f00} .ficha.alto{--c:#c62828} .ficha.pendiente{--c:#6f756f}
+    .cabeza{background:var(--c);color:#fff;text-align:center;padding:18px 12px}
+    .cabeza .ico{font-size:46px} .cabeza h3{font-size:28px;margin:4px 0}
+    .cabeza .chip{background:#fff;color:var(--c)}
+    .cuerpo{padding:14px}
+    .dato{background:#f3f8ef;border-radius:14px;padding:10px 12px;margin-bottom:10px}
+    .dato b{display:block;color:var(--hoja);font-size:13px}
+    .dato.dosis{background:#e8f1ff} .dato.riesgo{background:#fff1e0} .alto .dato.riesgo{background:#fdE4e4}
+    .cuerpo small{color:#667}
+    .mini{padding:18px 10px}
   </style>
 </head>
 <body>
-  <h2>🌿 Identificador de plantas medicinales</h2>
-  <div class="aviso"><b>⚠️ Antes de usar cualquier planta</b><br>Natural no significa seguro. La dosis importa: más cantidad no es mejor. Consulta a personal de salud, sobre todo en embarazo, lactancia, niñez, vejez, enfermedades de hígado o riñón, o si tomas medicamentos. La aplicación puede equivocarse: no consumas una planta solo por su resultado. En una intoxicación llama al <b>911</b>.</div>
-  <nav><button id="t1" class="on">📷 Identificar</button><button id="t2">🔎 Buscar planta</button></nav>
-  <section id="s1">
-  <p>Toma o sube una foto de la hoja sobre fondo blanco</p>
-  <label class="btn">📷 Tomar foto<input type="file" id="cam" accept="image/*" capture="environment"></label>
-  <label class="btn">🖼️ Subir imagen<input type="file" id="gal" accept="image/*"></label>
-  <p id="estado">Cargando modelo...</p>
-  <img id="foto" style="display:none">
-  <div><canvas id="vista" width="224" height="224"></canvas><div id="vistaTxt" style="display:none">Lo que ve el modelo</div></div>
-  <div id="card"></div>
-  <div id="prev"></div>
+<header>
+  <button id="atras" aria-label="Regresar" hidden>←</button>
+  <h1 id="titulo">Plantas medicinales</h1>
+</header>
+<main>
+  <section id="inicio">
+    <div class="aviso"><b>⚠️ Antes de usar cualquier planta</b><br>Natural no significa seguro. La dosis importa: más cantidad no es mejor. Consulta a personal de salud, sobre todo en embarazo, lactancia, niñez, vejez, enfermedades de hígado o riñón, o si tomas medicamentos. La aplicación puede equivocarse: no consumas una planta solo por su resultado. En una intoxicación llama al <b>911</b>.</div>
+    <button class="btn" id="irBuscar">🔎 Buscar planta por nombre</button>
+    <h2>Identifica una hoja</h2>
+    <p>Toma o sube una foto de la hoja sobre fondo blanco</p>
+    <label class="btn">📷 Tomar foto<input type="file" id="cam" accept="image/*" capture="environment"></label>
+    <label class="btn">🖼️ Subir imagen<input type="file" id="gal" accept="image/*"></label>
+    <p id="estado">Cargando modelo...</p>
+    <img id="foto" style="display:none">
+    <div><canvas id="vista" width="224" height="224"></canvas><div id="vistaTxt" style="display:none">Lo que ve el modelo</div></div>
+    <div id="card"></div>
+    <div id="prev"></div>
   </section>
-  <section id="s2" hidden>
+  <section id="lista" hidden>
+    <h2>Nuestras plantas</h2>
     <input id="q" type="search" placeholder="Escribe el nombre de la planta">
     <div id="res">Cargando catálogo...</div>
   </section>
+  <section id="detalle" hidden></section>
+</main>
 
 <script>
 let modelo, clases, info;
 let catalogo = [];
 const $ = id => document.getElementById(id);
 const limpio = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const etiqueta = p => ({alto:'Peligro', medio:'Con cuidado', pendiente:'Por verificar'}[p.nivel] || 'Uso tradicional');
 function ficha(p){
   const fuente = p.fuente ? `<a href="${p.fuente.u}" target="_blank" rel="noopener">${p.fuente.t}</a>` : 'Pendiente de verificar';
-  return `<div class="ficha ${p.nivel}"><h3>${p.nivel==='alto'?'⛔ ':''}${p.nombre}</h3><i>${p.cientifico}</i>
-  <p><b>¿Es medicinal?</b> ${p.medicinal}</p><p><b>Para qué se usa:</b> ${p.para}</p><p><b>Descripción:</b> ${p.descripcion}</p>
-  <p><b>Cuánto (dosis):</b> ${p.cuanto}</p><p><b>⚠️ Precauciones y riesgos:</b> ${p.riesgos}</p><small>Fuente de consulta: ${fuente}</small></div>`;
+  const dato = (t,v,c='') => `<div class="dato ${c}"><b>${t}</b>${v}</div>`;
+  return `<article class="ficha ${p.nivel}"><div class="cabeza"><h3>${p.nombre}</h3><i>${p.cientifico}</i><br><br><span class="chip">${etiqueta(p)}</span></div>
+  <div class="cuerpo">${dato('¿Es medicinal?',p.medicinal)}${dato('Para qué se usa',p.para)}${dato('🔍 Descripción',p.descripcion)}${dato('🥄 Cuánto (dosis)',p.cuanto,'dosis')}${dato('⚠️ Precauciones y riesgos',p.riesgos,'riesgo')}<small>Fuente de consulta: ${fuente}</small></div></article>`;
 }
 function buscar(){
   const t = limpio($('q').value);
   const r = catalogo.filter(p => limpio(p.nombre+' '+p.otros+' '+p.cientifico).includes(t));
-  if(!r.length){ $('res').innerHTML = '<div class="aviso">No está en el catálogo. Eso no significa que sea medicinal ni segura.</div>'; return; }
-  $('res').innerHTML = t ? r.map(ficha).join('') : r.map(p=>`<details class="ficha ${p.nivel}"><summary>${p.nombre}</summary>${ficha(p)}</details>`).join('');
+  $('res').innerHTML = r.length ? r.map(p=>`<button class="mini ${p.nivel}" data-i="${catalogo.indexOf(p)}"><b>${p.nombre}</b><i>${p.cientifico}</i><span class="chip">${etiqueta(p)}</span></button>`).join('')
+    : '<div class="aviso">No está en el catálogo. Eso no significa que sea medicinal ni segura.</div>';
 }
 async function cargarCatalogo(){
   try{ catalogo = await (await fetch('catalogo_plantas.json')).json(); buscar(); }
   catch(e){ $('res').textContent = 'No se pudo cargar catalogo_plantas.json'; }
 }
+// navegación: la flecha y el botón "atrás" del celular regresan a la pantalla anterior
+function mostrar(v){
+  const vista = v && v.v || 'inicio';
+  for(const s of ['inicio','lista','detalle']) $(s).hidden = s!==vista;
+  if(vista==='detalle') $('detalle').innerHTML = ficha(catalogo[v.i]);
+  $('atras').hidden = vista==='inicio';
+  window.scrollTo(0,0);
+}
+const ir = v => { history.pushState(v,''); mostrar(v); };
+$('irBuscar').addEventListener('click', ()=>ir({v:'lista'}));
+$('res').addEventListener('click', e=>{ const m = e.target.closest('.mini'); if(m) ir({v:'detalle', i:+m.dataset.i}); });
+$('atras').addEventListener('click', ()=>history.back());
+window.addEventListener('popstate', e=>mostrar(e.state));
+history.replaceState({v:'inicio'},'');
 $('q').addEventListener('input', buscar);
-for(const n of [1,2]) $('t'+n).addEventListener('click', ()=>{ for(const k of [1,2]){ $('s'+k).hidden = k!==n; $('t'+k).classList.toggle('on', k===n); } });
 cargarCatalogo();
 async function iniciar(){
   modelo = await tf.loadLayersModel('tfjs_model/model.json');
