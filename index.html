@@ -52,12 +52,12 @@
 </header>
 <main>
   <section id="inicio">
-    <div class="aviso"><b>⚠️ Antes de usar cualquier planta</b><br>Natural no significa seguro. La dosis importa: más cantidad no es mejor. Consulta a personal de salud, sobre todo en embarazo, lactancia, niñez, vejez, enfermedades de hígado o riñón, o si tomas medicamentos. La aplicación puede equivocarse: no consumas una planta solo por su resultado. En una intoxicación llama al <b>911</b>.</div>
-    <button class="btn" id="irBuscar">🔎 Buscar planta por nombre</button>
+    <div class="aviso"><b>Antes de usar cualquier planta</b><br>Natural no significa seguro. La dosis importa: más cantidad no es mejor. Consulta a personal de salud, sobre todo en embarazo, lactancia, niñez, vejez, enfermedades de hígado o riñón, o si tomas medicamentos. La aplicación puede equivocarse: no consumas una planta solo por su resultado. En una intoxicación llama al <b>911</b>.</div>
+    <button class="btn" id="irBuscar">Buscar planta por nombre</button>
     <h2>Identifica una hoja</h2>
     <p>Toma o sube una foto de la hoja sobre fondo blanco</p>
-    <label class="btn">📷 Tomar foto<input type="file" id="cam" accept="image/*" capture="environment"></label>
-    <label class="btn">🖼️ Subir imagen<input type="file" id="gal" accept="image/*"></label>
+    <label class="btn">Tomar foto<input type="file" id="cam" accept="image/*" capture="environment"></label>
+    <label class="btn">Subir imagen<input type="file" id="gal" accept="image/*"></label>
     <p id="estado">Cargando modelo...</p>
     <img id="foto" style="display:none">
     <div><canvas id="vista" width="224" height="224"></canvas><div id="vistaTxt" style="display:none">Lo que ve el modelo</div></div>
@@ -82,7 +82,7 @@ function ficha(p){
   const fuente = p.fuente ? `<a href="${p.fuente.u}" target="_blank" rel="noopener">${p.fuente.t}</a>` : 'Pendiente de verificar';
   const dato = (t,v,c='') => `<div class="dato ${c}"><b>${t}</b>${v}</div>`;
   return `<article class="ficha ${p.nivel}"><div class="cabeza"><h3>${p.nombre}</h3><i>${p.cientifico}</i><br><br><span class="chip">${etiqueta(p)}</span></div>
-  <div class="cuerpo">${dato('¿Es medicinal?',p.medicinal)}${dato('Para qué se usa',p.para)}${dato('🔍 Descripción',p.descripcion)}${dato('🥄 Cuánto (dosis)',p.cuanto,'dosis')}${dato('⚠️ Precauciones y riesgos',p.riesgos,'riesgo')}<small>Fuente de consulta: ${fuente}</small></div></article>`;
+  <div class="cuerpo">${dato('¿Es medicinal?',p.medicinal)}${dato('Para qué se usa',p.para)}${dato('Descripción',p.descripcion)}${dato('Cuánto (dosis)',p.cuanto,'dosis')}${dato('Precauciones y riesgos',p.riesgos,'riesgo')}<small>Fuente de consulta: ${fuente}</small></div></article>`;
 }
 function buscar(){
   const t = limpio($('q').value);
@@ -114,7 +114,7 @@ async function iniciar(){
   modelo = await tf.loadLayersModel('tfjs_model/model.json');
   clases = await (await fetch('clases.json')).json();
   info   = await (await fetch('plantas_info.json')).json();
-  document.getElementById('estado').textContent = 'Modelo listo ✅';
+  document.getElementById('estado').textContent = 'Modelo listo ';
 }
 iniciar();
 
