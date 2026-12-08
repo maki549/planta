@@ -113,17 +113,20 @@
   "clase": ""
  },
  {
-  "nombre": "Lengua de vaca",
-  "otros": "",
-  "cientifico": "Rumex spp.",
-  "medicinal": "Uso tradicional y comestible",
+  "clase": "lengua_vaca",
+  "nombre": "Lengua de vaca (tepozán)",
+  "otros": "tepozán, tepozán blanco, zompantle, lengua de toro. También se llama así a Buddleja sessiliflora",
+  "cientifico": "Buddleja cordata",
   "nivel": "medio",
-  "para": "Pendiente de verificar.",
-  "descripcion": "Hojas largas, a veces de borde ondulado. Se consume como quelite.",
-  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
-  "riesgos": "Varias especies de Rumex contienen oxalatos: precaución con problemas de riñón. Confirmar la especie.",
-  "fuente": null,
-  "clase": ""
+  "medicinal": "Sí, de uso tradicional; algunos efectos se han estudiado solo en laboratorio y animales.",
+  "para": "Cataplasmas y baños para heridas, golpes, granos y quemaduras. También se usa tradicionalmente para el dolor de estómago, los reumas y en baños después del parto.",
+  "descripcion": "Arbusto o árbol de hojas ovaladas y aterciopeladas, con vello blanquecino; flores pequeñas de color crema agrupadas en cabezuelas redondas.",
+  "cuanto": "Uso externo: hojas machacadas o hervidas, en cataplasma o baño. Para tomarla no hay una dosis establecida porque faltan estudios en personas.",
+  "riesgos": "No hay estudios suficientes de seguridad en personas. Evitar en embarazo y lactancia. En niños consulta a personal de salud: aunque se use para la diarrea infantil, esta puede deshidratar y necesita atención médica. No sustituye la atención de heridas profundas o infectadas.",
+  "fuente": {
+   "t": "Buddleja cordata (tepozán): usos tradicionales, International Journal of Molecular Sciences, 2024",
+   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11546301/"
+  }
  },
  {
   "nombre": "Pimpinela",
@@ -139,20 +142,17 @@
   "clase": ""
  },
  {
+  "clase": "cempasuchil",
   "nombre": "Cempasúchil",
-  "otros": "flor de muerto sempasuchil",
+  "otros": "cempaxóchitl, flor de muerto, flor de muertos",
   "cientifico": "Tagetes erecta",
-  "medicinal": "Sí, de uso tradicional",
-  "nivel": "precaucion",
-  "para": "Dolor de estómago, indigestión y cólicos.",
-  "descripcion": "Flor amarilla o naranja de aroma intenso.",
-  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
-  "riesgos": "En exceso puede causar náusea, vómito o diarrea. Puede causar alergia en la piel: no aplicar sobre ronchas sin consultar. Evitar en embarazo.",
-  "fuente": {
-   "t": "Infobae: efectos secundarios del té de cempasúchil",
-   "u": "https://www.infobae.com/mexico/2025/07/25/cuales-son-los-efectos-secundarios-del-te-de-cempasuchil/"
-  },
-  "clase": ""
+  "nivel": "pendiente",
+  "medicinal": "Sí, de uso tradicional; faltan estudios en personas que confirmen sus efectos.",
+  "para": "Té de flores o de hojas para molestias de estómago y gases. También se usa en las ofrendas de Día de Muertos.",
+  "descripcion": "Hierba de hojas divididas en segmentos alargados de borde aserrado y olor fuerte; flores grandes de color naranja o amarillo intenso.",
+  "cuanto": "Té: un puñito de flores u hojas en una taza de agua caliente, reposar unos minutos. Tomar poco y por pocos días; no existe una dosis establecida.",
+  "riesgos": "Puede causar alergia en personas sensibles a plantas de la familia de la manzanilla (Asteraceae). Sin datos de seguridad en embarazo, lactancia ni niños: evitar.",
+  "fuente": null
  },
  {
   "nombre": "Jazmín",
@@ -200,20 +200,17 @@
   "clase": ""
  },
  {
+  "clase": "ruda",
   "nombre": "Ruda",
-  "otros": "",
+  "otros": "ruda de castilla, ruda común",
   "cientifico": "Ruta graveolens",
-  "medicinal": "Uso tradicional, pero tóxica",
   "nivel": "alto",
-  "para": "Tradicionalmente dolor de estómago y de cabeza.",
-  "descripcion": "Arbusto pequeño de hojas verde azulado y olor fuerte.",
-  "cuanto": "No se recomienda tomarla.",
-  "riesgos": "Puede dañar hígado y riñón. Prohibida en embarazo (riesgo de aborto) y en niños. Puede causar reacciones en la piel con el sol.",
-  "fuente": {
-   "t": "INCHEM: Ruta graveolens",
-   "u": "https://www.inchem.org/documents/pims/plant/rutagrav.htm"
-  },
-  "clase": ""
+  "medicinal": "Sí, de uso tradicional, pero es riesgosa.",
+  "para": "Té para cólicos y dolor de estómago; muy usada en limpias.",
+  "descripcion": "Hojas divididas en lóbulos redondeados, de color verde azulado y olor fuerte.",
+  "cuanto": "No hay una dosis segura establecida. Se recomienda no tomarla en té sin indicación de personal de salud.",
+  "riesgos": "No usar en el embarazo (puede provocar aborto). En cantidades altas daña hígado y riñón. Si la tocas y te da el sol puede causar quemaduras y ampollas en la piel.",
+  "fuente": null
  },
  {
   "nombre": "Poleo",
@@ -232,20 +229,20 @@
   "clase": ""
  },
  {
-  "nombre": "Laurel",
-  "otros": "",
-  "cientifico": "Laurus nobilis",
-  "medicinal": "Sí, de uso tradicional",
+  "clase": "laurel",
+  "nombre": "Laurel mexicano",
+  "otros": "laurel, laurel de olor, laurelillo, ecapatli",
+  "cientifico": "Litsea glaucescens",
   "nivel": "precaucion",
-  "para": "Molestias digestivas y gases.",
-  "descripcion": "Hoja dura, alargada y aromática.",
-  "cuanto": "Indicación de clase (verificar con el profesor): 1 hoja en 500 ml de agua.",
-  "riesgos": "Infusiones concentradas pueden causar náusea, vómito e irritación del estómago. El aceite requiere más cuidado. Evitar infusión en embarazo y lactancia. Hay plantas parecidas tóxicas.",
+  "medicinal": "Sí, de uso tradicional y culinario.",
+  "para": "Té de hojas para el dolor de estómago, los cólicos y la tos; se usa también en baños después del parto y como condimento.",
+  "descripcion": "Árbol aromático de hojas lanceoladas, de borde liso y con aroma parecido al del laurel europeo.",
+  "cuanto": "Té: hervir unas hojas en agua unos 5 minutos y colar. Una receta del INPI indica de 6 a 8 gramos de hojas en litro y medio de agua. Como condimento, retirar la hoja antes de comer. Indicación dada en clase (verificar con el profesor): 1 hoja en 500 ml de agua.",
+  "riesgos": "Es una especie en peligro de extinción (NOM-059-SEMARNAT): no arrancarla del monte. La hoja entera puede causar atragantamiento. No hay estudios en embarazo ni lactancia: evitar. No confundir con la adelfa (Nerium oleander), que es muy tóxica.",
   "fuente": {
-   "t": "Eroski Consumer: el laurel",
-   "u": "https://www.consumer.es/?p=14876"
-  },
-  "clase": ""
+   "t": "ECOSUR, Ecofronteras: El laurel mexicano (Litsea glaucescens)",
+   "u": "https://revistas.ecosur.mx/ecofronteras/index.php/eco/article/download/2167/2320"
+  }
  },
  {
   "nombre": "Orégano",
@@ -290,17 +287,20 @@
   "clase": ""
  },
  {
+  "clase": "espule",
   "nombre": "Espule",
-  "otros": "",
-  "cientifico": "Por identificar",
-  "medicinal": "Pendiente de verificar",
-  "nivel": "pendiente",
-  "para": "Pendiente.",
-  "descripcion": "Falta confirmar el nombre.",
-  "cuanto": "Sin dosis segura verificada. Consulta a personal de salud antes de consumirla.",
-  "riesgos": "No consumir sin identificar.",
-  "fuente": null,
-  "clase": ""
+  "otros": "chipule, chipul, clavelillo",
+  "cientifico": "Pinaropappus roseus",
+  "nivel": "medio",
+  "medicinal": "Sí, de uso tradicional externo.",
+  "para": "Baños para secar granitos, salpullido y ronchas, incluso en bebés.",
+  "descripcion": "Hierba con roseta de hojas profundamente lobuladas de puntas espinosas; tallos delgados y largos con botones florales claros.",
+  "cuanto": "Uso externo: baño con la planta hervida en agua y entibiada. No se toma. La cantidad varía entre familias; prueba primero en una zona pequeña de piel.",
+  "riesgos": "Puede causar alergia en personas sensibles a plantas de la familia de la manzanilla (Asteraceae). En bebés consulta al pediatra: las ronchas pueden tener otras causas. Si hay fiebre, ampollas o empeoran, acude al médico.",
+  "fuente": {
+   "t": "Usos locales y tradición: estudio etnobotánico en San Pablo Cuatro Venados, Oaxaca (SciELO)",
+   "u": "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1405-27682021000200193"
+  }
  },
  {
   "nombre": "Óleo",
@@ -340,5 +340,115 @@
   "riesgos": "No tocar ni probar plantas desconocidas. No sustituye tratamiento médico.",
   "fuente": null,
   "clase": ""
+ },
+ {
+  "clase": "pirul",
+  "nombre": "Pirul",
+  "otros": "pirú, árbol del Perú, falso pimentero",
+  "cientifico": "Schinus molle",
+  "nivel": "medio",
+  "medicinal": "Sí, de uso tradicional externo.",
+  "para": "Baños, limpias y fomentos para dolores musculares y reumáticos.",
+  "descripcion": "Árbol de hojas compuestas y colgantes, con muchos foliolos largos y delgados; aroma resinoso; frutos pequeños rosados.",
+  "cuanto": "Uso externo: baño o fomento con ramas hervidas en agua y entibiada. No se recomienda tomarlo en té.",
+  "riesgos": "Puede irritar la piel o causar alergia (es de la familia del mango). No consumir hojas ni frutos en cantidad; evitar en el embarazo.",
+  "fuente": null
+ },
+ {
+  "clase": "granada",
+  "nombre": "Granada",
+  "otros": "granado",
+  "cientifico": "Punica granatum",
+  "nivel": "pendiente",
+  "medicinal": "Sí, de uso tradicional.",
+  "para": "Té de la cáscara del fruto o de las hojas para molestias de garganta y diarrea leve; el fruto se come.",
+  "descripcion": "Hojas simples, alargadas, de borde liso, brillantes y de color verde intenso, opuestas en el tallo.",
+  "cuanto": "Té: un trozo de cáscara seca o unas hojas hervidas unos minutos en una taza de agua; 1 taza, por pocos días.",
+  "riesgos": "No usar la corteza de la raíz ni del tallo: es tóxica. Una diarrea de más de 2 días necesita atención médica, sobre todo en niños. Consulta si tomas anticoagulantes u otros medicamentos.",
+  "fuente": null
+ },
+ {
+  "clase": "bugambilia",
+  "nombre": "Bugambilia",
+  "otros": "buganvilia, veranera, trinitaria",
+  "cientifico": "Bougainvillea spp.",
+  "nivel": "pendiente",
+  "medicinal": "Sí, de uso tradicional.",
+  "para": "Té de las brácteas (las \"flores\" de colores) para la tos y el resfriado leve.",
+  "descripcion": "Brácteas de papel de color magenta, rosa o morado que rodean flores pequeñas y blancas; hojas ovaladas y ramas con espinas.",
+  "cuanto": "Té: un puñito de brácteas en una taza de agua caliente; 1 o 2 tazas al día por pocos días.",
+  "riesgos": "Puede causar alergia en la piel o en las vías respiratorias. Las espinas lastiman. Sin datos de seguridad en embarazo y lactancia.",
+  "fuente": null
+ },
+ {
+  "clase": "higuerilla",
+  "nombre": "Higuerilla (ricino)",
+  "otros": "ricino, palma Christi, tártago",
+  "cientifico": "Ricinus communis",
+  "nivel": "alto",
+  "medicinal": "De uso tradicional (el aceite), pero la planta es muy tóxica.",
+  "para": "De sus semillas se obtiene el aceite de ricino, usado como laxante y en la piel.",
+  "descripcion": "Hojas grandes en forma de palma, con 5 a 11 lóbulos de borde dentado y nervaduras marcadas; tallos a veces rojizos.",
+  "cuanto": "No se prepara en casa. El aceite de ricino de farmacia solo se usa con indicación de personal de salud. Nunca té de hojas ni de semillas.",
+  "riesgos": "Las semillas contienen ricina: pocas pueden causar la muerte, sobre todo en niños. Mantener fuera del alcance de niños y mascotas. En una intoxicación llama al 911.",
+  "fuente": null
+ },
+ {
+  "clase": "epazote",
+  "nombre": "Epazote",
+  "otros": "pazote, paico, hierba hedionda",
+  "cientifico": "Dysphania ambrosioides",
+  "nivel": "medio",
+  "medicinal": "Sí, de uso tradicional y culinario, pero con riesgos.",
+  "para": "Condimento para frijoles, sopas y quesadillas. En la medicina tradicional se toma como té para gases, diarrea y parásitos intestinales.",
+  "descripcion": "Hierba de hojas alargadas, de borde dentado y olor muy fuerte; crece en manojos con tallos delgados.",
+  "cuanto": "Como condimento: unas pocas hojas en la comida. El té concentrado, las semillas y el aceite no se recomiendan: la dosis varía mucho y no está garantizada.",
+  "riesgos": "Su aceite puede causar intoxicaciones graves y muertes, sobre todo en niños. Evitar el té en el embarazo, la lactancia y en niños pequeños.",
+  "fuente": {
+   "t": "UTEP, Hojas de datos a base de hierbas: Epazote",
+   "u": "https://utep.edu/herbal-safety/hechos-herbarios/hojas-de-datos-a-base-de-hierbas/epazote.html"
+  }
+ },
+ {
+  "clase": "venenillo",
+  "nombre": "Venenillo",
+  "otros": "mata caballo, bandera española, flor de seda",
+  "cientifico": "Asclepias curassavica",
+  "nivel": "alto",
+  "medicinal": "No se recomienda como medicinal.",
+  "para": "Se le atribuyen usos tradicionales externos, pero es tóxica y no se recomienda usarla.",
+  "descripcion": "Hojas lanceoladas y opuestas, con látex blanco al cortarlas; flores rojo-naranja con centro amarillo.",
+  "cuanto": "No se toma ni se prepara en té.",
+  "riesgos": "Contiene cardenólidos que afectan el corazón si se ingieren. Su látex blanco irrita la piel y los ojos. Peligrosa para niños y animales. En una intoxicación llama al 911.",
+  "fuente": null
+ },
+ {
+  "clase": "rompe_platos",
+  "nombre": "Rompe platos",
+  "otros": "campanilla, quiebraplatos, gloria de la mañana",
+  "cientifico": "Ipomoea spp.",
+  "nivel": "alto",
+  "medicinal": "No se recomienda como medicinal.",
+  "para": "No se usa como remedio. Se incluye para poder reconocerla.",
+  "descripcion": "Enredadera con flores en forma de embudo de color morado o azul con el centro rosado; hojas en forma de corazón.",
+  "cuanto": "No se toma.",
+  "riesgos": "Es tóxica. Algunas especies de Ipomoea tienen semillas con sustancias que provocan vómito y alteraciones mentales. Mantener fuera del alcance de niños y mascotas. En una intoxicación llama al 911.",
+  "fuente": null
+ },
+ {
+  "clase": "cancer",
+  "nombre": "Cáncer (cancerina)",
+  "otros": "cancerina, copalchi, hierba del cáncer",
+  "cientifico": "Hintonia latiflora",
+  "nivel": "medio",
+  "medicinal": "De uso tradicional; faltan estudios en personas.",
+  "para": "Té tradicional para ayudar a controlar la glucosa. Existe la creencia popular de que ayuda contra el cáncer, pero no está comprobado.",
+  "descripcion": "Hojas simples, alargadas y puntiagudas, con nervadura central marcada.",
+  "cuanto": "Té o decocción de hojas o corteza. No hay una dosis establecida: no la uses en lugar de tu medicamento y avisa a tu médico.",
+  "riesgos": "Puede bajar la glucosa y causar hipoglucemia si tomas medicamentos para la diabetes. No sustituye el tratamiento del cáncer ni el de la diabetes. Evitar en el embarazo y la lactancia.",
+  "fuente": {
+   "t": "eSalud: Cancerina (Hintonia latiflora), usos, propiedades y precauciones",
+   "u": "https://www.esalud.com/cancerina/"
+  }
  }
 ]

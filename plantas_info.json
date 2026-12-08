@@ -1,4 +1,10 @@
 {
+  "jazmin": {
+    "nombre": "Jazmín",
+    "cientifico": "Jasminum spp.",
+    "caracteristicas": "Hojas verdes ovaladas; flores blancas muy aromáticas.",
+    "usos": "Uso aromático y relajante."
+  },
   "aloe_vera": {
     "nombre": "Aloe vera (sábila)",
     "cientifico": "Aloe barbadensis miller",
@@ -34,5 +40,83 @@
     "cientifico": "Citrus limon",
     "caracteristicas": "Hojas ovaladas, brillantes y de borde liso o ligeramente ondulado, con aroma cítrico al estrujarlas.",
     "usos": "Infusión de hojas para resfriados leves; fuente de vitamina C (fruto)."
+  },
+  "cempasuchil": {
+    "nombre": "Cempasúchil",
+    "cientifico": "Tagetes erecta",
+    "caracteristicas": "Hierba de hojas divididas en segmentos alargados de borde aserrado y olor fuerte; flores grandes de color naranja o amarillo intenso.",
+    "usos": "Té de flores o de hojas para molestias de estómago y gases. También se usa en las ofrendas de Día de Muertos. Té: un puñito de flores u hojas en una taza de agua caliente, reposar unos minutos. Tomar poco y por pocos días; no existe una dosis establecida."
+  },
+  "laurel": {
+    "nombre": "Laurel mexicano",
+    "cientifico": "Litsea glaucescens",
+    "caracteristicas": "Árbol aromático de hojas lanceoladas, de borde liso y con aroma parecido al del laurel europeo.",
+    "usos": "Té de hojas para el dolor de estómago, los cólicos y la tos; se usa también en baños después del parto y como condimento. Té: hervir unas hojas en agua unos 5 minutos y colar. Una receta del INPI indica de 6 a 8 gramos de hojas en litro y medio de agua. Como condimento, retirar la hoja antes de comer."
+  },
+  "pirul": {
+    "nombre": "Pirul",
+    "cientifico": "Schinus molle",
+    "caracteristicas": "Árbol de hojas compuestas y colgantes, con muchos foliolos largos y delgados; aroma resinoso; frutos pequeños rosados.",
+    "usos": "Baños, limpias y fomentos para dolores musculares y reumáticos. Uso externo: baño o fomento con ramas hervidas en agua y entibiada. No se recomienda tomarlo en té."
+  },
+  "granada": {
+    "nombre": "Granada",
+    "cientifico": "Punica granatum",
+    "caracteristicas": "Hojas simples, alargadas, de borde liso, brillantes y de color verde intenso, opuestas en el tallo.",
+    "usos": "Té de la cáscara del fruto o de las hojas para molestias de garganta y diarrea leve; el fruto se come. Té: un trozo de cáscara seca o unas hojas hervidas unos minutos en una taza de agua; 1 taza, por pocos días."
+  },
+  "ruda": {
+    "nombre": "Ruda",
+    "cientifico": "Ruta graveolens",
+    "caracteristicas": "Hojas divididas en lóbulos redondeados, de color verde azulado y olor fuerte.",
+    "usos": "Té para cólicos y dolor de estómago; muy usada en limpias. No hay una dosis segura establecida. Se recomienda no tomarla en té sin indicación de personal de salud."
+  },
+  "bugambilia": {
+    "nombre": "Bugambilia",
+    "cientifico": "Bougainvillea spp.",
+    "caracteristicas": "Brácteas de papel de color magenta, rosa o morado que rodean flores pequeñas y blancas; hojas ovaladas y ramas con espinas.",
+    "usos": "Té de las brácteas (las \"flores\" de colores) para la tos y el resfriado leve. Té: un puñito de brácteas en una taza de agua caliente; 1 o 2 tazas al día por pocos días."
+  },
+  "higuerilla": {
+    "nombre": "Higuerilla (ricino)",
+    "cientifico": "Ricinus communis",
+    "caracteristicas": "Hojas grandes en forma de palma, con 5 a 11 lóbulos de borde dentado y nervaduras marcadas; tallos a veces rojizos.",
+    "usos": "De sus semillas se obtiene el aceite de ricino, usado como laxante y en la piel. No se prepara en casa. El aceite de ricino de farmacia solo se usa con indicación de personal de salud. Nunca té de hojas ni de semillas."
+  },
+  "epazote": {
+    "nombre": "Epazote",
+    "cientifico": "Dysphania ambrosioides",
+    "caracteristicas": "Hierba de hojas alargadas, de borde dentado y olor muy fuerte; crece en manojos con tallos delgados.",
+    "usos": "Condimento para frijoles, sopas y quesadillas. En la medicina tradicional se toma como té para gases, diarrea y parásitos intestinales. Como condimento: unas pocas hojas en la comida. El té concentrado, las semillas y el aceite no se recomiendan: la dosis varía mucho y no está garantizada."
+  },
+  "venenillo": {
+    "nombre": "Venenillo",
+    "cientifico": "Asclepias curassavica",
+    "caracteristicas": "Hojas lanceoladas y opuestas, con látex blanco al cortarlas; flores rojo-naranja con centro amarillo.",
+    "usos": "Se le atribuyen usos tradicionales externos, pero es tóxica y no se recomienda usarla. No se toma ni se prepara en té."
+  },
+  "rompe_platos": {
+    "nombre": "Rompe platos",
+    "cientifico": "Ipomoea spp.",
+    "caracteristicas": "Enredadera con flores en forma de embudo de color morado o azul con el centro rosado; hojas en forma de corazón.",
+    "usos": "No se usa como remedio. Se incluye para poder reconocerla. No se toma."
+  },
+  "espule": {
+    "nombre": "Espule",
+    "cientifico": "Pinaropappus roseus",
+    "caracteristicas": "Hierba con roseta de hojas profundamente lobuladas de puntas espinosas; tallos delgados y largos con botones florales claros.",
+    "usos": "Baños para secar granitos, salpullido y ronchas, incluso en bebés. Uso externo: baño con la planta hervida en agua y entibiada. No se toma. La cantidad varía entre familias; prueba primero en una zona pequeña de piel."
+  },
+  "cancer": {
+    "nombre": "Cáncer (cancerina)",
+    "cientifico": "Hintonia latiflora",
+    "caracteristicas": "Hojas simples, alargadas y puntiagudas, con nervadura central marcada.",
+    "usos": "Té tradicional para ayudar a controlar la glucosa. Existe la creencia popular de que ayuda contra el cáncer, pero no está comprobado. Té o decocción de hojas o corteza. No hay una dosis establecida: no la uses en lugar de tu medicamento y avisa a tu médico."
+  },
+  "lengua_vaca": {
+    "nombre": "Lengua de vaca (tepozán)",
+    "cientifico": "Buddleja cordata",
+    "caracteristicas": "Arbusto o árbol de hojas ovaladas y aterciopeladas, con vello blanquecino; flores pequeñas de color crema agrupadas en cabezuelas redondas.",
+    "usos": "Cataplasmas y baños para heridas, golpes, granos y quemaduras. También se usa tradicionalmente para el dolor de estómago, los reumas y en baños después del parto. Uso externo: hojas machacadas o hervidas, en cataplasma o baño. Para tomarla no hay una dosis establecida porque faltan estudios en personas."
   }
 }
